@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>TechVision - Blog de Tecnologia</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">
+🚀 TechVision
+</div>
+
+
+<nav>
+<a href="#">Início</a>
+<a href="#posts">Posts</a>
+<a href="#categorias">Categorias</a>
+<a href="#sobre">Sobre</a>
+</nav>
+
+
+<button id="themeButton">
+🌙
+</button>
+
+</header>
+
+
+
+<section class="hero">
+
+<div>
+
+<h1>
+O futuro da tecnologia começa aqui
+</h1>
+
+<p>
+Notícias, análises e novidades sobre inteligência artificial,
+programação, gadgets e inovação.
+</p>
+
+
+<button class="btn">
+Explorar artigos
+</button>
+
+</div>
+
+
+<img src="https://picsum.photos/600/400">
+
+</section>
+
+
+
+
+
+<section class="search">
+
+<input 
+type="text"
+placeholder="Pesquisar artigos..."
+id="searchInput"
+>
+
+</section>
+
+
+
+
+
+<section id="categorias">
+
+<h2>Categorias</h2>
+
+
+<div class="categories">
+
+<div>
+💻 Programação
+</div>
+
+<div>
+🤖 Inteligência Artificial
+</div>
+
+<div>
+📱 Gadgets
+</div>
+
+<div>
+🔒 Segurança
+</div>
+
+<div>
+🎮 Games
+</div>
+
+</div>
+
+</section>
+
+
+
+
+
+
+
+<section id="posts">
+
+<h2>Últimos Posts</h2>
+
+
+<div class="posts">
+
+
+
+<article>
+
+<img src="https://picsum.photos/400/250?1">
+
+<h3>
+O impacto da Inteligência Artificial
+</h3>
+
+<p>
+Como a IA está mudando empresas,
+escolas e a vida das pessoas.
+</p>
+
+<button>
+Ler mais
+</button>
+
+</article>
+
+
+
+
+
+<article>
+
+<img src="https://picsum.photos/400/250?2">
+
+<h3>
+As melhores linguagens de programação
+</h3>
+
+<p>
+Descubra quais tecnologias estão
+dominando o mercado.
+</p>
+
+<button>
+Ler mais
+</button>
+
+</article>
+
+
+
+
+
+
+<article>
+
+<img src="https://picsum.photos/400/250?3">
+
+<h3>
+Segurança digital em 2026
+</h3>
+
+<p>
+Proteja seus dados contra ameaças
+digitais modernas.
+</p>
+
+<button>
+Ler mais
+</button>
+
+</article>
+
+
+
+
+
+
+</div>
+
+</section>
+
+
+
+
+
+
+
+
+<section class="newsletter">
+
+
+<h2>
+Receba novidades
+</h2>
+
+
+<p>
+Assine nossa newsletter de tecnologia.
+</p>
+
+
+<input placeholder="Seu email">
+
+<button>
+Inscrever
+</button>
+
+
+</section>
+
+
+
+
+
+
+
+
+<section id="sobre">
+
+<h2>
+Sobre o TechVision
+</h2>
+
+
+<p>
+
+O TechVision é um blog dedicado a trazer
+informações sobre tecnologia, inovação,
+programação e tendências digitais.
+
+Nosso objetivo é explicar tecnologia
+de forma simples e interessante.
+
+</p>
+
+
+</section>
+
+
+
+
+
+
+
+
+<footer>
+
+<h3>
+🚀 TechVision
+</h3>
+
+<p>
+© 2026 Todos os direitos reservados.
+</p>
+
+
+<div>
+
+<a href="#">
+Instagram
+</a>
+
+<a href="#">
+YouTube
+</a>
+
+<a href="#">
+GitHub
+</a>
+
+</div>
+
+
+</footer>
+
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
